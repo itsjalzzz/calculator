@@ -1,0 +1,62 @@
+body{
+    margin: 0;
+    padding: 0%;
+    width: 100%;
+    height: 100vh;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+.calculator{
+    align-items: center;
+    justify-content: center;
+    width: 400px;
+    height: max-content;
+    border: 1px solid black;
+    border-radius: 20px;
+    padding: 20px;
+    background-color: pink;
+    box-shadow: 0px 0px 10px black;
+}
+input{
+    color: black;
+    text-align: right;
+    font-size: 40px;
+    width: 100%;
+    height: 80px;
+    border: 1px solid black;
+    background-color: rgb(227, 227, 227);
+    box-shadow: 0 0 5px black;
+}
+.button{
+    align-items: center;
+    justify-content: center;
+    size: 20px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+.button button{
+    font-size: 30px;
+    margin: 10px;
+    width: 70px;
+    height: 70px;
+    border: 0;
+    border-radius: 10px;
+    box-shadow: 5px 5px 5px black;
+}
+.button .btnOperator{
+    background-color: orange;
+}
+.button .btnOperatorHasil{
+    background-color: lightskyblue;
+    width: 160px;
+}
+.button button:active{
+    background-color: rgb(196, 196, 196);
+}
+.button button:hover{
+    box-shadow: 0 0 5px black;
+}
